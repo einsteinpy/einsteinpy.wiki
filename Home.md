@@ -9,4 +9,4 @@ EinsteinPy is an open source pure Python package dedicated to problems arising i
 
 ### Next release
 
-einsteinpy 0.1 https://github.com/einsteinpy/einsteinpy/milestone/1
+einsteinpy 0.2 https://github.com/einsteinpy/einsteinpy/milestone/2
