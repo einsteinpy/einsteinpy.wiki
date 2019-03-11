@@ -1,5 +1,3 @@
-# SOCIS application draft
-
 ### Organization Name
 EinsteinPy
 
