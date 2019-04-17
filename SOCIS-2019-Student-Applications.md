@@ -15,3 +15,5 @@ Please add to the list your name and a short description of your project with an
 
 
 ### Project #5 - Adaptive Mesh Refinement for EinsteinPy
+
+* [[Priyanshu Khandelwal|SOCIS 2019 Priyanshu Khandelwal]]
