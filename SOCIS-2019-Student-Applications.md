@@ -8,7 +8,7 @@ Please add to the list your name and a short description of your project with an
 
 ### Project #3 - Visual Relativity using EinsteinPy
 
-* [[Shreyas Bapat|SOCIS 2019 Shreyas Bapat]] - Visual Relativity using EinsteinPy
+* [[Shreyas Bapat|SOCIS 2019 Shreyas Bapat]]
 
 ### Project #4 - Implementation of gravitational lensing in Schwarzschild hypersurface
 
