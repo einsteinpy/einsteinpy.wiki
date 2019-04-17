@@ -7,7 +7,7 @@ EinsteinPy was accepted in the ESA Summer of Code in Space (SOCIS) program for t
 * [[SOCIS-Ideas]]
 * [[SOCIS-2019-Student-Applications]]
 * [[SOCIS-2019-Final-plan]]
-* [[SOCIS-2019-Organisation-Proposal]]
+* [[SOCIS-2019---Organisation-Proposal]]
 
 [SOCIS website](http://socis.esa.int/)
 Application deadline: 4th May 2019
