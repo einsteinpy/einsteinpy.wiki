@@ -2,6 +2,7 @@ Please add to the list your name and a short description of your project with an
 
 ### Project #1 - Addition of null geodesics for Schwarzschild and Kerr Geometries
 
+* [[Ritwik Saha|SOCIS 2019 Ritwik Saha]]
 
 ### Project #2 - Extension of the library as a package for symbolic calculations
 
