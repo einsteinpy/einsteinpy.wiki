@@ -118,4 +118,4 @@ The goal is to implement basic Adaptive Mesh Refinement (AMR) in EinsteinPy whic
 
 ### Expected Outcomes
 
-  - Basic implementation of some AMR techniques
+  - Implementation of some AMR techniques
