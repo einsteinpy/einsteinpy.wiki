@@ -1,2 +1,3 @@
 Please add to the list your name and a short description of your project with an internal link to the full description of the project you propose and the timeline you plan to follow.
 
+- Varun Singh: My project #14 involves improving the plotting ecosystem and adding a web app to display the results. [Proposal](https://docs.google.com/document/d/1P1moSCJu15GPFGzqqA5vM8pi-VWRihRdxXaj1l9wc88/edit?usp=sharing)
