@@ -13,4 +13,4 @@ einsteinpy 0.2 https://github.com/einsteinpy/einsteinpy/milestone/2
 
 ## Summer of Code
 
-EinsteinPy has been selected for [[SOCIS 2019]], student application closes May 4th 2019. If you are a student and you want to start preparing your application, let us know in our chat and mailing list! (See links at the bottom)
+Sofia Ortin Vela is selected for SOCIS 2019
