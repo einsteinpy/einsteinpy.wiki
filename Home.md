@@ -14,3 +14,5 @@ einsteinpy 0.2 https://github.com/einsteinpy/einsteinpy/milestone/2
 ## Summer of Code
 
 Sofia Ortin Vela is selected for SOCIS 2019
+
+Chinmay Talegaonkar and Varun Singh are selected for honorary projects in SOCIS 2019 
