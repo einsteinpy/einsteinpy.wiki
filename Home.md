@@ -9,10 +9,8 @@ EinsteinPy is an open source pure Python package dedicated to problems arising i
 
 ### Next release
 
-einsteinpy 0.2 https://github.com/einsteinpy/einsteinpy/milestone/2
+[einsteinpy 0.3.0](https://github.com/einsteinpy/einsteinpy/milestone/3)
 
 ## Summer of Code
 
-Sofia Ortin Vela is selected for SOCIS 2019
-
-Chinmay Talegaonkar and Varun Singh are selected for honorary projects in SOCIS 2019 
+Sofia Ortin Vela and Varun Singh Successfully completed their SOCIS Projects!
