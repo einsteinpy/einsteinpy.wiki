@@ -16,4 +16,11 @@ If you're familiar with Terminal, you can do the following:
 
 Squashing commits can be a tricky process but once you figure it out, it's really helpful and keeps our repo concise and clean.
 
+Also, we would ask you to rebase your branch. Rebasing means playing your changes(commits) on top of the new commits on the master branch. This is because, while you were working on your change, the master branch may also have incorporated new changes. Rebasing keeps our commit history linear and clean.
+
+Steps to rebase : 
+* `git remote add upstream https://github.com/einsteinpy/einsteinpy.git` if you don't have `upstream` set.
+* `git pull --rebase upstream master`
+* `git push origin <your-branch-name> -f` to force push your branch.
+
 Shamelessly inspired by : https://github.com/wprig/wprig/wiki/How-to-squash-commits
