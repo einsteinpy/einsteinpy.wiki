@@ -13,4 +13,4 @@ EinsteinPy is an open source pure Python package dedicated to problems arising i
 
 ## Summer of Code
 
-Sofia Ortin Vela and Varun Singh Successfully completed their SOCIS Projects!
+Jyotirmaya Shivottam is selected as a GSoC 2020 Student!
