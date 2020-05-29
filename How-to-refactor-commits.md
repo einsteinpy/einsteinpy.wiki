@@ -26,4 +26,3 @@ Steps to rebase :
 * `git switch <your branch name>`
 * `git rebase master`
 
-Shamelessly inspired by : https://github.com/wprig/wprig/wiki/How-to-squash-commits
