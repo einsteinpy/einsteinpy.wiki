@@ -20,7 +20,10 @@ Also, we would ask you to rebase your branch. Rebasing means playing your change
 
 Steps to rebase : 
 * `git remote add upstream https://github.com/einsteinpy/einsteinpy.git` if you don't have `upstream` set.
-* `git pull --rebase upstream master`
-* `git push origin <your-branch-name> -f` to force push your branch.
+* `git fetch origin master`
+* `git switch master`
+* `git rebase upstream/master`
+* `git switch <your branch name>`
+* `git rebase master`
 
 Shamelessly inspired by : https://github.com/wprig/wprig/wiki/How-to-squash-commits
