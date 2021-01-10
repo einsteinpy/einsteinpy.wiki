@@ -19,6 +19,8 @@ Before you push
 
 You will need to have `tox`, `pytest` (& `pytest-cov`) and `radon` installed, which can be done easily via `pip`. Also, usually you can skip `radon`, if you feel, your code additions are not too complicated. Learn more [here](https://docs.codeclimate.com/docs/cyclomatic-complexity).
 
+Also, if you have added some new classes or functions, that should be "publicly visible", add them to the `__all__` variable in the corresponding `__init__.py` files.
+
 After you push (Proceed with caution)
 -------------------------------------
 It's quite possible that after making changes, adding tests and tweaking little things, you end up with many commits. Most of those commits can usually be combined and we would prefer to keep our commit history clean and concise. There are two ways (or rather 1 proper way and 1 "hack") to deal with this:
