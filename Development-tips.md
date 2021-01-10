@@ -31,6 +31,9 @@ It's quite possible that after making changes, adding tests and tweaking little 
         * `git commit --amend -m <commit message here>`
         * `git push -f` (Force pushing alters commit history and can be dangerous too)
 
+When your PR is ready to be merged
+----------------------------------
+We need to [maintain a CHANGELOG](https://keepachangelog.com/en/1.0.0/) for every release, we make. As such, when your PR is marked ready to be merged, add short lines about the corresponding changes/fixes to the CHANGELOG [here](https://github.com/qbiwan/einsteinpy/blob/master/CHANGELOG). Also, add your GitHub name under "CONTRIBUTORS" in the same file.
 
 After your PR is merged
 -----------------------
