@@ -20,7 +20,7 @@ Also, we would ask you to rebase your branch. Rebasing means playing your change
 
 Steps to rebase : 
 * `git remote add upstream https://github.com/einsteinpy/einsteinpy.git` if you don't have `upstream` set.
-* `git fetch upstream master`
+* `git fetch upstream`
 * `git switch master`
 * `git rebase upstream/master`
 * `git switch <your branch name>`
