@@ -4,8 +4,8 @@ Some applications that interact with git repos will provide a user interface for
 
 If you're familiar with Terminal, you can do the following:
 
-* Make sure your branch is up to date with the master branch.
-* Run `git rebase -i master`.
+* Make sure your branch is up to date with the main branch.
+* Run `git rebase -i main`.
 * You should see a list of commits, each commit starting with the word "pick".
 * Make sure the first commit says "pick" and change the rest from "pick" to "squash".
 -- This will squash each commit into the previous commit, which will continue until every commit is squashed into the first commit.
@@ -16,13 +16,13 @@ If you're familiar with Terminal, you can do the following:
 
 Squashing commits can be a tricky process but once you figure it out, it's really helpful and keeps our repo concise and clean.
 
-Also, we would ask you to rebase your branch. Rebasing means playing your changes(commits) on top of the new commits on the master branch. This is because, while you were working on your change, the master branch may also have incorporated new changes. Rebasing keeps our commit history linear and clean.
+Also, we would ask you to rebase your branch. Rebasing means playing your changes(commits) on top of the new commits on the main branch. This is because, while you were working on your change, the main branch may also have incorporated new changes. Rebasing keeps our commit history linear and clean.
 
 Steps to rebase : 
 * `git remote add upstream https://github.com/einsteinpy/einsteinpy.git` if you don't have `upstream` set.
 * `git fetch upstream`
-* `git switch master`
-* `git rebase upstream/master`
+* `git switch main`
+* `git rebase upstream/main`
 * `git switch <your branch name>`
-* `git rebase master`
+* `git rebase main`
 
