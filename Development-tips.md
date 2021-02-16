@@ -1,5 +1,14 @@
 A collection of general EinsteinPy development tips. Interested folks are recommended to read [CONTRIBUTING](https://github.com/einsteinpy/einsteinpy/blob/main/CONTRIBUTING.rst) before reading this.
 
+Table of Contents
+-----------------
+1. [General tips](#general-tips)
+2. [Before you push](#before-you-push)
+3. [After you push](#after-you-push-proceed-with-caution)
+4. [When your PR is ready to be merged](#when-your-pr-is-ready-to-be-merged)
+5. [After your PR is merged](#after-your-pr-is-merged)
+6. [Bonus](#bonus-how-to-build-docs-cross-platform)
+
 General tips
 ------------
 * Always create a new branch for every "topical" change. For example, if you are fixing two unrelated issues, create two separate branches and open two separate pull requests to `upstream/main`. In general, it is not recommended to make changes to `main` directly.
