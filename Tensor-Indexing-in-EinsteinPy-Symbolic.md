@@ -1,4 +1,3 @@
-## Guide for indexing used in EinsteinPy Symbolic
 Let us use the Riemann Tensor, $R_{abcd}$, here, since it is commonly calculated and is one of the more complex tensors supported by EinsteinPy. Also, let us represent indices by colors. We will use the following convention: $\color{#D13649}a\color{#EA8702}b\color{#E8D215}c\color{#41BAC0}d$.
 
 ![image](https://user-images.githubusercontent.com/31299799/198575533-24f6b6d4-1e95-4885-8fa7-3424aad76ff2.png)
