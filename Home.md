@@ -9,8 +9,4 @@ EinsteinPy is an open source pure Python package dedicated to problems arising i
 
 ### Next release
 
-[einsteinpy 0.4.0](https://github.com/einsteinpy/einsteinpy/milestone/4)
-
-## Summer of Code
-
-Jyotirmaya Shivottam is selected as a GSoC 2020 Student!
+[einsteinpy 0.6.0](https://github.com/einsteinpy/einsteinpy/milestone/6)
